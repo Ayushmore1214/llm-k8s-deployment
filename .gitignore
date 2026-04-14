@@ -1,0 +1,4 @@
+__pycache__/
+.env
+kind
+.pytest_cache/
