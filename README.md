@@ -1,6 +1,7 @@
 # K8s-LLM-Observability Stack 🤖📊
 
 A production-ready (demo) deployment of an Open Source LLM (TinyLlama) on a Kubernetes cluster with real-time health monitoring using Prometheus and Grafana. Built for the DrDroid DevRel Assignment.
+ADD KIND CREATE CLUSTER FOR THIS!!
 
 ## 🚀 Architecture
 - **Infrastructure:** Kubernetes (Kind - Kubernetes in Docker)
