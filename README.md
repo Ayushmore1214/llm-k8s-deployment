@@ -63,7 +63,11 @@ You need to open three tunnels to link the K8s internal network to your local en
 | **LLM API** | `kubectl port-forward svc/ollama-service 11434:11434` | `http://localhost:11434` |
 | **Grafana** | `kubectl port-forward svc/obs-grafana 3000:80` | `http://localhost:3000` |
 | **Chatbot UI** | `python -m streamlit run app.py` | `http://localhost:8501` |
+# 1. Install the missing modules
+pip install streamlit requests
 
+# 2. Run it (using 'python3' to be safe)
+python3 -m streamlit run app.py
 ---
 
 ## 📈 Monitoring Guide
