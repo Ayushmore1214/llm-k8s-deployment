@@ -90,12 +90,15 @@ python3 -m streamlit run app.py
 5. Interact with the Chatbot and observe the CPU and Memory usage spikes in the Grafana dashboard.
 
 Run a prompt in the Chatbot and watch the CPU/Memory usage spike in Grafana. If it stays red, you know exactly why your infra is struggling.
+<div align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWt6NGNwazhwbzBsYnJvZjg1cWNwZHNpazd5NW1xa2FxNnYxYWJyYyZlcD12MV9pbnRlcm5hbF9naWQmY3Q9Zw/QkH8vnCaAsYGC9RM01/giphy.gif" width="400" />
+</div>
 
 ## 🧹 The Clean-Up
 Don't hog resources on your machine!
 ```bash
 kind delete cluster --name llm-deploy
 ```
-If you want to understand what we did in this setup, I wrote a deep-dive here: **[INSERT HASHNODE/NOTION LINK]**
+If you want to understand what we did in this setup in more depth, I wrote a deep-dive here: **[INSERT HASHNODE/NOTION LINK]**
 
 Made with ❤️ by Ayush More. If this helped you learn how to monitor AI, give it a ⭐ and find me on [LinkedIn](https://www.linkedin.com/in/ayushmore1214/).
