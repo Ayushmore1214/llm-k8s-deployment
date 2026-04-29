@@ -24,10 +24,10 @@ chmod +x ./kind
 sudo mv ./kind /usr/local/bin/kind
 
 # Create the cluster
-kind create cluster --name drdroid-llm
+kind create cluster --name llm-deploy
 
 # Link kubectl to the new Kind cluster
-kind export kubeconfig --name drdroid-llm
+kind export kubeconfig --name llm-deploy
 ```
 
 ## 2. Deploy LLM Infrastructure
