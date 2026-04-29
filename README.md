@@ -99,6 +99,6 @@ Don't hog resources on your machine!
 ```bash
 kind delete cluster --name llm-deploy
 ```
-If you want to understand what we did in this setup in more depth, I wrote a deep-dive here: **[INSERT HASHNODE/NOTION LINK]**
+If you want to understand what we did in this setup in more depth, I wrote a deep-dive here: https://heyyayush.hashnode.dev/how-to-deploy-an-open-source-llm-reliably-on-kubernetes?utm_source=hashnode&utm_medium=feed
 
 Made with ❤️ by Ayush More. If this helped you learn how to monitor AI, give it a ⭐ and find me on [LinkedIn](https://www.linkedin.com/in/ayushmore1214/).
